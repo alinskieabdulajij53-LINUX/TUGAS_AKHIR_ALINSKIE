@@ -1,6 +1,8 @@
 # Akun Login SIPN (Sistem Informasi Pengelolaan Nilai)
 
 **Password semua akun: `password123`**
+DAN password untuk admin adalah 12345
+password untuk mutia19 12345
 
 | Role  | Username           | Nama                         | Keterangan |
 |-------|--------------------|------------------------------|------------|
